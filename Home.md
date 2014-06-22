@@ -8,11 +8,11 @@ https://github.com/smalruby/smalruby-installer-for-windows/archive/master.zip �
 
 表示された画面には「C:¥Users¥＜いろいろな英語＞¥smalruby-installer-for-windows-master」と表示されていますので、キーボードを使って「C:¥」を入れます。
 
-![「C:￥」を入れる](images/extract.png)
+![「C:￥」を入れる](https://raw.github.com/wiki/smalruby/smalruby-installer-for-windows/images/extract.png)
 
 そして、「展開(E)」ボタンをクリックします。
 
-![展開されるまでしばらく待つ](images/extracting.png)
+![展開されるまでしばらく待つ](https://raw.github.com/wiki/smalruby/smalruby-installer-for-windows/images/extracting.png)
 
 数分すると、ファイルが展開（てんかい）されて新しい画面が表示されます。その中にある「run-smalruby」または「run-smalruby.bat」をダブルクリックして開きます。
 
