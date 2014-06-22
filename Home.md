@@ -1,6 +1,6 @@
 ## スモウルビーインストーラの使い方
 
-### Windows 7とWindows 8.1の場合
+### ダウンロード・展開
 
 https://github.com/smalruby/smalruby-installer-for-windows/archive/master.zip からZIP形式（じっぷけいしき）のファイルをダウンロードします。ダウンロードしたファイルの名前は `smalruby-installer-for-windows-master.zip` です。
 
@@ -26,7 +26,11 @@ Windows 8.1の画面
 
 ![展開されるまでしばらく待つ](https://raw.github.com/wiki/smalruby/smalruby-installer-for-windows/images/extracting.png)
 
-ファイルが展開（てんかい）されて新しい画面が表示されます。その中にある `run-smalruby` または `run-smalruby.bat` をダブルクリックして開きます。
+ファイルが展開（てんかい）されて新しい画面が表示されます。
+
+### スモウルビーを動かす
+
+その中にある `run-smalruby` または `run-smalruby.bat` をダブルクリックして開きます。
 
 Windows 8.1の場合、ここで「WindowsによってPCが保護（ほご）されました」と表示された場合、画面に「詳細情報（しょうさいじょうほう）」と表示されていますのでそれをクリックします。すると、「実行」ボタンが表示されますので、「実行」ボタンをクリックします。
 
@@ -40,6 +44,10 @@ Windows 8.1の場合、ここで「WindowsによってPCが保護（ほご）さ
 
 これで、あなたのコンピュータでスモウルビーが動くようになりました♪
 
+### スモウルビーを終わりにする
+
 スモウルビーを終わりにするときには、インターネットの画面を閉じて、黒い画面を閉じればOKです。また、そんなことをしなくてもコンピュータを終了するだけでもいいです。
+
+### 今度、スモウルビーを動かす時は
 
 最後に、もう一度スモウルビーを動かすには、エクスプローラで `Windows (C:)` ー `smalruby-installer-for-windows-master` を開いて、 `run-smalruby` または `run-smalruby.bat` をダブルクリックして開けばOKです。
