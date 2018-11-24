@@ -1,12 +1,12 @@
 ## スモウルビーインストーラの使い方
 
-### Windows 7とWindows 8.1の場合
+### Windows 7、Windows 8.1、Windows 10の場合
 
-https://github.com/smalruby/smalruby-installer-for-windows/archive/master.zip からZIP形式（じっぷけいしき）のファイルをダウンロードします。ダウンロードしたファイルの名前は `smalruby-installer-for-windows-master.zip` です。
+https://github.com/smalruby/smalruby-installer-for-windows/archive/shimane_fujitsu_h29.zip からZIP形式（じっぷけいしき）のファイルをダウンロードします。ダウンロードしたファイルの名前は `smalruby-installer-for-windows-shimane_fujitsu_h29.zip` です。
 
 そのファイルを右クリックして、「すべて展開(T)...」を選びます。
 
-表示された画面には `C:¥Users¥＜いろいろな英語＞¥smalruby-installer-for-windows-master` と表示されていますので、キーボードを使って `C:¥` を入れ、そして、「展開(E)」ボタンをクリックします。
+表示された画面には `C:¥Users¥＜いろいろな英語＞¥smalruby-installer-for-windows-shimane_fujitsu_h29` と表示されていますので、キーボードを使って `C:¥` を入れ、そして、「展開(E)」ボタンをクリックします。
 
 Windows 7の画面
 
@@ -42,4 +42,4 @@ Windows 8.1の場合、ここで「WindowsによってPCが保護（ほご）さ
 
 スモウルビーを終わりにするときには、インターネットの画面を閉じて、黒い画面を閉じればOKです。また、そんなことをしなくてもコンピュータを終了するだけでもいいです。
 
-最後に、もう一度スモウルビーを動かすには、エクスプローラで `Windows (C:)` ー `smalruby-installer-for-windows-master` を開いて、 `run-smalruby` または `run-smalruby.bat` をダブルクリックして開けばOKです。
+最後に、もう一度スモウルビーを動かすには、エクスプローラで `Windows (C:)` ー `smalruby-installer-for-windows-shimane_fujitsu_h29` を開いて、 `run-smalruby` または `run-smalruby.bat` をダブルクリックして開けばOKです。
